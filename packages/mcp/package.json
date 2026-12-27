@@ -24,7 +24,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@weft/core": "workspace:*",
     "@weft/design-io": "workspace:*",
     "@weft/workspace": "workspace:*",
